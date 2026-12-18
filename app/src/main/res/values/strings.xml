@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NFC读写器</string>
+    <string name="hce_service_desc">NFC 卡片模拟（NDEF Type 4 标签）</string>
+    <string name="hce_aid_desc">NDEF Type 4 Tag Application</string>
+</resources>
